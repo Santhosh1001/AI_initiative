@@ -1,0 +1,33 @@
+# Core Dependencies
+gradio>=4.0.0
+pyyaml>=6.0
+
+# Document Processing
+PyMuPDF>=1.23.0
+
+# Text Processing - Fixed versions
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-core>=0.1.0
+langchain-text-splitters>=0.0.1
+
+# Embeddings & Vector Store
+sentence-transformers>=2.2.2
+chromadb>=0.4.22
+
+# Re-ranking
+transformers>=4.35.0
+
+# Utilities
+numpy>=1.24.0
+pandas>=2.0.0
+tqdm>=4.65.0
+
+# Optional: GPU Support (uncomment if using GPU)
+# torch>=2.0.0
+# torchvision>=0.15.0
+
+# Development Tools (optional)
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
